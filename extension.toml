@@ -1,0 +1,8 @@
+id = "dawn-reef-theme"
+name = "Dawn Reef Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A dawn reef theme for Zed."
+repository = "https://github.com/example/dawn-reef-theme"
+themes = ["./themes/dawn-reef.json"]
